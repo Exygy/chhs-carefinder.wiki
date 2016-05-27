@@ -9,7 +9,7 @@ The Project Management wiki documents the prototype sprint schedule, summary of 
 The Product Management wiki details how requirements are documented in the form of a product backlog, as well as how requirements are flowed from the Design team through to the Engineering team.
 
 [Design](https://github.com/Exygy/chhs-carefinder/wiki/03.-Design)  
-The Design wiki explains the design methodology followed in the prototype and provides documentation on the user research techniques employed
+The Design wiki explains the design methodology followed in the prototype and provides documentation on the user research techniques employed.
 
 [Engineering](https://github.com/Exygy/chhs-carefinder/wiki/04.-Engineering)  
 The Engineering wiki documents the technical approach including the development best practices, quality assurance process, and technical architecture.
