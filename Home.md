@@ -7,4 +7,6 @@ This wiki provides complete documentation of the prototype developed for the Cal
 The project management wiki documents the prototype sprint schedule, summary of the staff and their roles, and the tools used to complete the prototype.
 
 
+[Product Management](https://github.com/Exygy/chhs-carefinder/wiki/Product-Management)
 
+The product management wiki details how requirements are documented in the form of a product backlog, as well as how requirements are flowed from the Design team through to the Engineering team.
