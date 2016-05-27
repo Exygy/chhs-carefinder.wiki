@@ -1,4 +1,4 @@
-This wiki provides complete documentation of the prototype developed for the California Health and Human Services Agency in response to the ADPQ Vendor Pool Submission
+This wiki provides complete documentation of the prototype developed for the California Health and Human Services Agency in response to the ADPQ Vendor Pool Submission.
 
 #Contents
 
