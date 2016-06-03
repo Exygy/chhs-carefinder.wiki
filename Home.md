@@ -19,3 +19,5 @@ The Metrics and Reporting wiki provides a summary of the metrics used to measure
 
 [Assumptions](https://github.com/Exygy/chhs-carefinder/wiki/06.-Assumptions)  
 The Assumptions wiki lists the key assumptions made by the Product Owner in driving the product development, given the open-ended prompt.
+
+_For additional prototype artifacts, please visit our Google drive folder: https://drive.google.com/folderview?id=0B2eDIC9gfe26MlhHME1TaU52TkE&usp=sharing_
