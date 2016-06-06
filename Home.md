@@ -14,10 +14,13 @@ The Design wiki explains the design methodology followed in the prototype and pr
 [Engineering](https://github.com/Exygy/chhs-carefinder/wiki/04.-Engineering)  
 The Engineering wiki documents the technical approach including the development best practices, quality assurance process, and technical architecture.
 
-[Metrics and Reporting](https://github.com/Exygy/chhs-carefinder/wiki/05.-Metrics-and-Reporting)  
+[Prototype Guidelines](https://github.com/Exygy/chhs-carefinder/wiki/05.-Prototype-Guidelines)  
 The Metrics and Reporting wiki provides a summary of the metrics used to measure the scrum teams' performance as well as the product development progress.
 
-[Assumptions](https://github.com/Exygy/chhs-carefinder/wiki/06.-Assumptions)  
+[Metrics and Reporting](https://github.com/Exygy/chhs-carefinder/wiki/06.-Metrics-and-Reporting)  
+The Metrics and Reporting wiki provides a summary of the metrics used to measure the scrum teams' performance as well as the product development progress.
+
+[Assumptions](https://github.com/Exygy/chhs-carefinder/wiki/07.-Assumptions)  
 The Assumptions wiki lists the key assumptions made by the Product Owner in driving the product development, given the open-ended prompt.
 
 _For additional prototype artifacts, please visit our Google drive folder: https://drive.google.com/folderview?id=0B2eDIC9gfe26MlhHME1TaU52TkE&usp=sharing_
