@@ -15,7 +15,7 @@ The Design wiki explains the design methodology followed in the prototype and pr
 The Engineering wiki documents the technical approach including the development best practices, quality assurance process, and technical architecture.
 
 [Prototype Guidelines](https://github.com/Exygy/chhs-carefinder/wiki/05.-Prototype-Guidelines)  
-The Metrics and Reporting wiki provides a summary of the metrics used to measure the scrum teams' performance as well as the product development progress.
+This wiki provides details on the prototype technical features, configuration and installation instructions.
 
 [Metrics and Reporting](https://github.com/Exygy/chhs-carefinder/wiki/06.-Metrics-and-Reporting)  
 The Metrics and Reporting wiki provides a summary of the metrics used to measure the scrum teams' performance as well as the product development progress.
